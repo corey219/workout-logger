@@ -426,9 +426,9 @@ const MIN_1RM_BASELINE = {
   'hammer-curl': 21.5,
   'tricep-ext': 25,         // 11/17: 16.25×16×RIR0 (left arm)
   'lateral-raise': 23,      // 12/12: 15×16 to failure
-  'hip-thrust': 225,        // 11/19: barbell 135×20 (reps only, 20-rep est is rough)
+  'hip-thrust': 227,        // 12/20: 155×12×RIR2
   'single-leg-rdl': 20.5,   // confirmed multiple sessions
-  'bulgarian-split-squat': 41, // 12/13: 30×9×RIR2
+  'bulgarian-split-squat': 42, // 12/20: 30×10×RIR2
   'db-pullover': 66,        // 12/12: 45×12×RIR2
   'rdl': 64.5,              // 11/19: 45×10×RIR3
 };
@@ -491,9 +491,9 @@ const SESSIONS = {
     title: 'Lower Power',
     phases: {
       '1': [
-        { id: 'hip-thrust', name: 'Hip thrust — BARBELL 155 x 12s, NO test set', sets: 4, reps: 12, rir: 2, rest: 150, equipment: 'barbell', overrideTarget: 155, note: '4x10 at 155 on 12/13, easy. Same 155, now 12s. 165 after a clean 4x12. Stop with 2+ left, NO test set, no adding weight mid-session. Low back arching or working -> end the set. Pad the bar. Bench edge under the shoulder blades, chin tucked, eyes on your knees at the top, ribs down - squeeze glutes, do not arch. Ramp: bar x8, 95 x5, 135 x3.' },
-        { id: 'rdl', name: 'Romanian deadlift (DBs) — 45 x 8s, SLOW + SHORT RANGE', sets: 3, reps: 8, rir: 3, rest: 120, overrideTarget: 45, note: '3x10 at 40 on 12/13 with 4 left on every set -> 45 per hand, back down to 8 reps. Use 45, not more. Stop with 3 left. 3 sec down. Push your hips BACK, soft knees, dumbbells slide down your thighs. STOP when your hips stop moving back (about knee height). Hamstrings, not low back. Any back signal -> stop, glute bridges 3x15.' },
-        { id: 'bulgarian-split-squat', name: 'BSS — 30 x 10s', sets: 3, reps: 10, rir: 2, rest: 120, overrideTarget: 30, note: '3x9 at 30 on 12/13 with 2 left -> 10s. 9 is fine on set 3 if a 10th would leave less than 2. 3x10 with 2 left -> 35. REST 45 SEC BETWEEN LEGS. Stop each leg with 1-2 left - not a failure lift. Log the lower leg. LEFT LEG FIRST. BACK FOOT: TOES TUCKED (ball of the foot on the bench, shoe on). Salt/electrolytes before.' },
+        { id: 'hip-thrust', name: 'Hip thrust — BARBELL 165 x 10s, NO test set', sets: 4, reps: 10, rir: 2, rest: 150, equipment: 'barbell', overrideTarget: 165, note: '4x12 at 155 on 12/20 with 2 left -> 165 (bar + 45s + 10s + 5s) for 10s. Stop with 2+ left, NO test set, no adding weight mid-session. Low back arching or working -> end the set. Pad the bar. Bench edge under the shoulder blades, chin tucked, eyes on your knees at the top, ribs down - squeeze glutes, do not arch. Ramp: bar x8, 95 x5, 135 x3.' },
+        { id: 'rdl', name: 'Romanian deadlift (DBs) — 45 x 8s, SLOW + SHORT RANGE', sets: 3, reps: 8, rir: 3, rest: 120, overrideTarget: 45, note: 'You stayed at 40 x 3x8 on 12/20 with 4 left - too easy to count. 45 per hand this time, 3x8, stop with 3 left. Use 45, not more. 3 sec down. Push your hips BACK, soft knees, dumbbells slide down your thighs. STOP when your hips stop moving back (about knee height). Hamstrings, not low back. Any back signal -> stop, glute bridges 3x15.' },
+        { id: 'bulgarian-split-squat', name: 'BSS — 30 x 11s', sets: 3, reps: 11, rir: 2, rest: 120, overrideTarget: 30, note: '3x10 at 30 on 12/20 with 2 left -> 11s. 10 is fine on set 3 if an 11th would leave less than 2. Then 12s, then 35 for sets of 6 (35 for 8s is not there yet). REST 45 SEC BETWEEN LEGS. Stop each leg with 1-2 left - not a failure lift. Log the lower leg. LEFT LEG FIRST. BACK FOOT: TOES TUCKED (ball of the foot on the bench, shoe on). Salt/electrolytes before.' },
         { id: 'standing-calf', name: 'Single-leg calf raise — HOLD 45, 10/10 + test set', sets: 3, reps: 10, rir: 2, rest: 45, equipment: 'bodyweight', note: '12, 12, then only 12 on the test set holding 45 on 12/13. Stay at 45 (one adjustable), held on the SAME side as the working leg, other hand on a wall. Full stretch at the bottom. Sets 1-2: STOP at 10 to save something for the last set. LAST SET: go until you cannot do another clean rep, log it as RIR 0 - that number sets the next target. Aim to beat 12. Type 45 in. Tell me if grip or balance gives out before the calf does.' },
         { id: 'ab-rollout', name: 'Ab wheel rollout (from knees) — 3x11, STOP at 2 left', sets: 3, reps: 11, rir: 2, rest: 60, equipment: 'bodyweight', note: '11/11/11 on 12/13, set 3 had 1 left. Same 3x11 until EVERY set leaves 2 - if set 3 would not, stop at 10. NEVER to failure on this lift, the last grinding reps are where the low back sags. Pelvis tucked.' },
       ],
@@ -612,9 +612,9 @@ const SESSIONS = {
     title: 'Lower 45-min (alternating pairs)',
     phases: {
       '1': [
-        { id: 'hip-thrust', name: 'A1 · Hip thrust — BARBELL 155 x 12s, NO test set', sets: 4, reps: 12, rir: 2, rest: 75, equipment: 'barbell', overrideTarget: 155, note: '4x10 at 155 on 12/13, easy. Same 155, now 12s. 165 after a clean 4x12. Stop with 2+ left, NO test set, no adding weight mid-session. Low back arching or working -> end the set. Pad the bar. Bench edge under the shoulder blades, chin tucked, eyes on your knees at the top, ribs down - squeeze glutes, do not arch. Alternate with A2.' },
-        { id: 'rdl', name: 'A2 · Romanian deadlift (DBs) — 45 x 8s, SLOW + SHORT RANGE', sets: 3, reps: 8, rir: 3, rest: 75, overrideTarget: 45, note: '3x10 at 40 on 12/13 with 4 left on every set -> 45 per hand, back down to 8 reps. Use 45, not more. Stop with 3 left. 3 sec down. Push your hips BACK, soft knees, dumbbells slide down your thighs. STOP when your hips stop moving back (about knee height). Hamstrings, not low back. Any back signal -> stop, glute bridges 3x15. Alternate with A1.' },
-        { id: 'bulgarian-split-squat', name: 'B1 · BSS — 30 x 10s', sets: 3, reps: 10, rir: 2, rest: 75, overrideTarget: 30, note: '3x9 at 30 on 12/13 with 2 left -> 10s. 9 is fine on set 3 if a 10th would leave less than 2. 3x10 with 2 left -> 35. REST 45 SEC BETWEEN LEGS. Stop each leg with 1-2 left - not a failure lift. Log the lower leg. LEFT LEG FIRST. BACK FOOT: TOES TUCKED (ball of the foot on the bench, shoe on). Salt/electrolytes before. Alternate with B2.' },
+        { id: 'hip-thrust', name: 'A1 · Hip thrust — BARBELL 165 x 10s, NO test set', sets: 4, reps: 10, rir: 2, rest: 75, equipment: 'barbell', overrideTarget: 165, note: '4x12 at 155 on 12/20 with 2 left -> 165 (bar + 45s + 10s + 5s) for 10s. Stop with 2+ left, NO test set, no adding weight mid-session. Low back arching or working -> end the set. Pad the bar. Bench edge under the shoulder blades, chin tucked, eyes on your knees at the top, ribs down - squeeze glutes, do not arch. Alternate with A2.' },
+        { id: 'rdl', name: 'A2 · Romanian deadlift (DBs) — 45 x 8s, SLOW + SHORT RANGE', sets: 3, reps: 8, rir: 3, rest: 75, overrideTarget: 45, note: 'You stayed at 40 x 3x8 on 12/20 with 4 left - too easy to count. 45 per hand this time, 3x8, stop with 3 left. Use 45, not more. 3 sec down. Push your hips BACK, soft knees, dumbbells slide down your thighs. STOP when your hips stop moving back (about knee height). Hamstrings, not low back. Any back signal -> stop, glute bridges 3x15. Alternate with A1.' },
+        { id: 'bulgarian-split-squat', name: 'B1 · BSS — 30 x 11s', sets: 3, reps: 11, rir: 2, rest: 75, overrideTarget: 30, note: '3x10 at 30 on 12/20 with 2 left -> 11s. 10 is fine on set 3 if an 11th would leave less than 2. Then 12s, then 35 for sets of 6 (35 for 8s is not there yet). REST 45 SEC BETWEEN LEGS. Stop each leg with 1-2 left - not a failure lift. Log the lower leg. LEFT LEG FIRST. BACK FOOT: TOES TUCKED (ball of the foot on the bench, shoe on). Salt/electrolytes before. Alternate with B2.' },
         { id: 'standing-calf', name: 'B2 · Single-leg calf raise — HOLD 45, 10/10 + test set', sets: 3, reps: 10, rir: 2, rest: 45, equipment: 'bodyweight', note: '12, 12, then only 12 on the test set holding 45 on 12/13. Stay at 45 (one adjustable), held on the SAME side as the working leg, other hand on a wall. Full stretch at the bottom. Sets 1-2: STOP at 10 to save something for the last set. LAST SET: go until you cannot do another clean rep, log it as RIR 0 - that number sets the next target. Aim to beat 12. Type 45 in. Tell me if grip or balance gives out before the calf does. Alternate with B1.' },
         { id: 'ab-rollout', name: 'C · Ab wheel rollout (from knees) — 2x11, STOP at 2 left', sets: 2, reps: 11, rir: 2, rest: 45, equipment: 'bodyweight', note: '11/11/11 on 12/13, set 3 had 1 left. Same 3x11 until EVERY set leaves 2 - if set 3 would not, stop at 10. NEVER to failure on this lift, the last grinding reps are where the low back sags. Pelvis tucked. Skip if the clock runs out.' },
       ],
@@ -844,11 +844,22 @@ function formatRestLabel(seconds) {
 // ============================================================================
 // State
 // ============================================================================
+// Estimates only ever rise, so one typo (an extra digit, both dumbbells added together)
+// would stick forever. Baselines are refreshed after every session, so anything far
+// above one is a typo, not strength.
+const ONE_RM_TYPO_FACTOR = 1.5;
+
 let state = loadState();
+
+// The day this card was opened. Pinned, so a tab left open past midnight keeps
+// reading and exporting the same session it is writing to (12/20: sets typed into
+// a card opened the day before exported as an empty session).
+let activeDate = todayKey();
 
 function withBaselines(oneRMs) {
   Object.entries(MIN_1RM_BASELINE).forEach(([liftId, value]) => {
-    if (oneRMs[liftId] == null || Number(oneRMs[liftId]) < value) {
+    const current = Number(oneRMs[liftId]);
+    if (oneRMs[liftId] == null || current < value || current > value * ONE_RM_TYPO_FACTOR) {
       oneRMs[liftId] = value;
     }
   });
@@ -888,7 +899,23 @@ function todayKey() {
 }
 
 function sessionKey() {
-  return `${todayKey()}--${state.currentSession}`;
+  return `${activeDate}--${state.currentSession}`;
+}
+
+function sessionHasData(key) {
+  const session = state.sessions[key];
+  if (!session || !session.lifts) return false;
+  return Object.values(session.lifts).some(l => (l.sets || []).some(x =>
+    (x.reps !== '' && x.reps != null) || (x.weight !== '' && x.weight != null)));
+}
+
+// Move an untouched card forward to today. A card that already has sets typed in
+// stays on the day it was started.
+function rollDateIfIdle() {
+  const today = todayKey();
+  if (activeDate === today || sessionHasData(sessionKey())) return false;
+  activeDate = today;
+  return true;
 }
 
 function getSetData() {
@@ -903,7 +930,9 @@ function getSetData() {
 // Render
 // ============================================================================
 function render() {
-  document.getElementById('date').textContent = todayKey();
+  document.getElementById('date').textContent = activeDate === todayKey()
+    ? activeDate
+    : `${activeDate} · card from an earlier day - reload the page to start a new one`;
   document.getElementById('session-select').value = state.currentSession;
   document.getElementById('phase-select').value = state.currentPhase;
   document.getElementById('phase-pill').textContent = `Phase ${state.currentPhase} · ${
@@ -1085,6 +1114,8 @@ function updateLift1RM(liftId) {
   // Asymmetric update rule (concept-rep-load-relationships): a session's 1RM-eq
   // only raises the stored estimate. RIR-capped / deload / return sessions produce
   // lower numbers by design — those are load-management choices, not strength data.
+  const baseline = MIN_1RM_BASELINE[liftId];
+  if (baseline && best > baseline * ONE_RM_TYPO_FACTOR) return;
   if (best > (Number(state.oneRMs[liftId]) || 0)) {
     state.oneRMs[liftId] = best;
     saveState();
@@ -1154,7 +1185,9 @@ function tickRest() {
 
 // Catch up the moment the page is shown again (after a lock screen or app switch).
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden) tickRest();
+  if (document.hidden) return;
+  tickRest();
+  if (rollDateIfIdle()) render();
 });
 
 function updateRestDisplay() {
@@ -1224,8 +1257,8 @@ document.getElementById('rest-add-btn').addEventListener('click', () => {
 function exportMarkdown() {
   const session = SESSIONS[state.currentSession];
   const data = getSetData();
-  const date = todayKey();
-  const dayName = new Date().toLocaleDateString('en-US', { weekday: 'short' });
+  const date = activeDate;
+  const dayName = new Date(activeDate + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short' });
 
   let md = `### ${date} (${dayName}) — ${session.title}\n\n`;
   md += `**Phase ${state.currentPhase}.** RIR per program.\n\n`;
@@ -1316,7 +1349,7 @@ async function saveToWiki() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         markdown: md,
-        date: todayKey(),
+        date: activeDate,
         sessionTitle: SESSIONS[state.currentSession].title,
         phase: state.currentPhase,
         oneRMs: state.oneRMs,
@@ -1351,6 +1384,7 @@ function showToast(text) {
 // ============================================================================
 document.getElementById('session-select').addEventListener('change', e => {
   state.currentSession = e.target.value;
+  activeDate = todayKey();
   saveState();
   render();
 });
@@ -1369,6 +1403,8 @@ document.getElementById('recalc-btn').addEventListener('click', () => {
   showToast('Refreshed');
 });
 document.getElementById('reset-btn').addEventListener('click', () => {
+  // On a card left over from an earlier day, start today fresh without deleting that day.
+  if (activeDate !== todayKey()) { activeDate = todayKey(); render(); return; }
   if (!confirm('Clear all sets logged in this session? (1RM estimates preserved.)')) return;
   delete state.sessions[sessionKey()];
   saveState();
